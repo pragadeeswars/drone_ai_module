@@ -1,0 +1,9 @@
+# Core AI & Computer Vision
+ultralytics==8.0.204          # YOLOv8 object detection & tracking
+opencv-python==4.8.1.78       # OpenCV for image/video processing
+numpy==1.25.2                  # Numpy for array & math operations
+
+# Optional but recommended for image/video processing & debugging
+matplotlib==3.8.1 (debug?visuals)
+scipy==1.11.1(OpenCV functions)
+pillow==10.1.0(image handling)
